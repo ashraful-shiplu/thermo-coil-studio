@@ -1,0 +1,3 @@
+test_id,source_record,regime,project,metric,measured,standard_uncertainty,notes
+holdout-1,formula-reference-holdout-1,dry laminar isothermal,holdout-1.thermocoil.json,tube_pressure_loss_pa,108.37091905101776,0.05,Analytical reference values only.
+holdout-1,formula-reference-holdout-1,dry laminar isothermal,holdout-1.thermocoil.json,heat_to_air_w,0,,Analytical reference values only.

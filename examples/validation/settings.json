@@ -1,0 +1,20 @@
+{
+  "factor": "serial_round_bend_loss",
+  "lower": 0.7,
+  "upper": 1.5,
+  "bounds_basis": "Analytical verification bracket chosen to enclose the known 1.25 multiplier for a 2.0 reference return coefficient. This is not an experimental bound.",
+  "multiplier_tolerance": 3e-05,
+  "uncertainty_weighted": true,
+  "tolerances": [
+    {
+      "metric": "tube_pressure_loss_pa",
+      "absolute": 0.01,
+      "relative": 0
+    },
+    {
+      "metric": "heat_to_air_w",
+      "absolute": 0.001,
+      "relative": 0
+    }
+  ]
+}

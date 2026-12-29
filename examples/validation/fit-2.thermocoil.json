@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "name": "Analytical isothermal water fit-2",
+  "notes": "Analytical calibration verification. Isothermal laminar-water pressure reference with nominal K = 1.6 per return. No measured data.",
+  "geometry": {
+    "finned_length_m": 0.5,
+    "rows": 1,
+    "tubes_per_row": 4,
+    "transverse_pitch_m": 0.0254,
+    "longitudinal_pitch_m": 0.022,
+    "outside_diameter_m": 0.00952,
+    "inside_diameter_m": 0.008,
+    "roughness_m": 1.5e-06,
+    "arrangement": "inline",
+    "tube_material": {
+      "id": "c12200",
+      "name": "C12200 copper",
+      "density_kg_m3": 8940.0,
+      "conductivity_w_mk": 330.0,
+      "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+    },
+    "fin": null
+  },
+  "fluid": {
+    "name": "Water",
+    "backend": "water_table",
+    "mass_flow_kg_s": 0.0075,
+    "state": {
+      "pair": "pt",
+      "pressure_pa": 300000.0,
+      "temperature_k": 313
+    }
+  },
+  "air": {
+    "backend": "ideal_moist_air",
+    "pressure_pa": 101325.0,
+    "dry_bulb_k": 313,
+    "humidity": {
+      "kind": "relative_humidity",
+      "value": 0.2
+    },
+    "dry_air_mass_flow_kg_s": 0.24
+  },
+  "setup": {
+    "segments_per_leg": 8,
+    "air_film_w_m2k": 42.0,
+    "air_fouling_m2k_w": 0.0,
+    "bend_loss_k": 1.6,
+    "iteration_limit": 70,
+    "result_budget_mb": 128
+  }
+}

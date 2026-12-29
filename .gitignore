@@ -1,0 +1,23 @@
+# Build output and packages
+/target/
+
+# Native CoolProp, which the repository does not include
+/native/
+
+# Your own projects, and reports and exports written into this folder
+/*.json
+/*.html
+/*.xlsx
+/*.csv
+/*.step
+*.results.json
+
+# Material catalog
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Settings of local tools
+__pycache__/
+/.claude/
+/.codex/

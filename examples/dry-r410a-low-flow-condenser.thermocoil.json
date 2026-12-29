@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "name": "R410A low-flow round-tube condenser",
+  "notes": "Illustrative full small-bore low-flow path with a prescribed air film. No experimental measurements.",
+  "geometry": {
+    "finned_length_m": 0.65,
+    "rows": 1,
+    "tubes_per_row": 4,
+    "transverse_pitch_m": 0.0254,
+    "longitudinal_pitch_m": 0.022,
+    "outside_diameter_m": 0.00635,
+    "inside_diameter_m": 0.0058,
+    "roughness_m": 1.5E-06,
+    "arrangement": "inline",
+    "tube_material": {
+      "id": "c12200",
+      "name": "C12200 copper",
+      "density_kg_m3": 8940.0,
+      "conductivity_w_mk": 330.0,
+      "source": "KME Cu-DHP technical datasheet, annealed at 20 °C"
+    },
+    "fin": {
+      "pitch_m": 0.00254,
+      "thickness_m": 0.00012,
+      "material": {
+        "id": "aa3003-o",
+        "name": "3003-O aluminum",
+        "density_kg_m3": 2730.0,
+        "conductivity_w_mk": 193.0,
+        "source": "Kaiser Aluminum Alloy 3003, O temper at 20 °C"
+      }
+    }
+  },
+  "fluid": {
+    "name": "R410A",
+    "backend": "r410a_condenser_table",
+    "mass_flow_kg_s": 0.0007926238265007033,
+    "state": {
+      "pair": "pt",
+      "pressure_pa": 2400000,
+      "temperature_k": 324.15
+    }
+  },
+  "air": {
+    "backend": "ideal_moist_air",
+    "pressure_pa": 101325.0,
+    "dry_bulb_k": 295.15,
+    "humidity": {
+      "kind": "relative_humidity",
+      "value": 0.4
+    },
+    "dry_air_mass_flow_kg_s": 0.06
+  },
+  "setup": {
+    "model": "dry_r410a_low_flow_condenser",
+    "segments_per_leg": 16,
+    "air_film_w_m2k": 42.0,
+    "air_fouling_m2k_w": 0.0,
+    "bend_loss_k": 0.0,
+    "iteration_limit": 70,
+    "result_budget_mb": 128
+  }
+}

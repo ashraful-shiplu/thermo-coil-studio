@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "name": "Illustrative dry herringbone R32 coil",
+  "notes": "Illustrative staggered herringbone-fin rating using published airside correlations. No measured coil results.",
+  "geometry": {
+    "finned_length_m": 1.6,
+    "rows": 3,
+    "tubes_per_row": 8,
+    "transverse_pitch_m": 0.0254,
+    "longitudinal_pitch_m": 0.01905,
+    "outside_diameter_m": 0.00953,
+    "inside_diameter_m": 0.008,
+    "roughness_m": 1.5e-6,
+    "arrangement": "staggered",
+    "tube_material": {
+      "id": "c12200",
+      "name": "C12200 copper",
+      "density_kg_m3": 8940.0,
+      "conductivity_w_mk": 330.0,
+      "source": "KME Cu-DHP technical datasheet, annealed at 20 °C"
+    },
+    "fin": {
+      "pitch_m": 0.00254,
+      "thickness_m": 0.000115,
+      "material": {
+        "id": "aa3003-o",
+        "name": "3003-O aluminum",
+        "density_kg_m3": 2730.0,
+        "conductivity_w_mk": 193.0,
+        "source": "Kaiser Aluminum Alloy 3003, O temper at 20 °C"
+      },
+      "herringbone": {
+        "half_wavelength_m": 0.0047625,
+        "peak_to_valley_m": 0.00137
+      }
+    }
+  },
+  "fluid": {
+    "name": "R32",
+    "backend": "r32_condenser_table",
+    "mass_flow_kg_s": 0.02,
+    "state": {
+      "pair": "pt",
+      "pressure_pa": 2450000.0,
+      "temperature_k": 333.15
+    }
+  },
+  "air": {
+    "backend": "ideal_moist_air",
+    "pressure_pa": 101325.0,
+    "dry_bulb_k": 295.15,
+    "humidity": {
+      "kind": "relative_humidity",
+      "value": 0.4
+    },
+    "dry_air_mass_flow_kg_s": 0.6
+  },
+  "setup": {
+    "model": "dry_r32_condenser",
+    "airside_model": "wang_herringbone_dry",
+    "segments_per_leg": 16,
+    "air_film_w_m2k": 42.0,
+    "air_fouling_m2k_w": 0.0,
+    "bend_loss_k": 0.0,
+    "iteration_limit": 70,
+    "result_budget_mb": 128
+  }
+}

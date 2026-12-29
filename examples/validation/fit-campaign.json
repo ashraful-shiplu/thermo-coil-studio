@@ -1,0 +1,6 @@
+{
+  "id": "analytical-fit-1",
+  "evidence": "analytical",
+  "source": "ThermoCoil Studio analytical isothermal pressure benchmark, docs/experimental-validation.md",
+  "protocol": "Hagen-Poiseuille friction and specified return loss evaluated from the published inlet-property table. Observation uncertainties are numerical fixture weights. No measurements."
+}

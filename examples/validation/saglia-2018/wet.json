@@ -1,0 +1,364 @@
+{
+  "format": "thermocoil-validation/1",
+  "campaign": {
+    "id": "saglia-2018-plain-fin-wet",
+    "evidence": "experimental",
+    "scope": "reconstructed_coil",
+    "source": "Pietro Saglia (2018), University of Padua, https://hdl.handle.net/20.500.14242/173020, Tables 6.1, 6.3, and 6.6",
+    "protocol": "Use the reported dry film fit (Eq. 6.12) at measured volumetric flow and the published non-unit Lewis factor. The circuit, absolute pressures and connector K are assumptions. Table 6.4 does not specify standard uncertainties for the exact reconciled total or sensible quantities in Table 6.6."
+  },
+  "cases": [
+    {
+      "id": "wet-1",
+      "source_record": "Table 6.6, row 1, 30 g/kg",
+      "regime": "dehumidifying, circuit reconstructed",
+      "notes": "Published cooling duties converted to signed heat-to-air. Total reported duty reconciles both measured streams.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia wet coil at 30 g/kg dry air",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.05,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 298.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 316.15,
+          "humidity": {
+            "kind": "humidity_ratio",
+            "value": 0.03
+          },
+          "dry_air_mass_flow_kg_s": 0.07397015157415752
+        },
+        "setup": {
+          "model": "wet_chilled_water",
+          "airside_model": "prescribed",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 63.180004568518655,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128,
+          "wet_mass_transfer": {
+            "lewis_factor": 0.5,
+            "source": "Pietro Saglia (2018), University of Padua, https://hdl.handle.net/20.500.14242/173020, section 6.5.1"
+          }
+        }
+      },
+      "observations": [
+        {
+          "metric": "heat_to_air_w",
+          "measured": -919
+        },
+        {
+          "metric": "sensible_heat_to_air_w",
+          "measured": -768
+        }
+      ]
+    },
+    {
+      "id": "wet-2",
+      "source_record": "Table 6.6, row 2, 41 g/kg",
+      "regime": "dehumidifying, circuit reconstructed",
+      "notes": "Published cooling duties converted to signed heat-to-air. Total reported duty reconciles both measured streams.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia wet coil at 41 g/kg dry air",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.05,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 298.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 316.15,
+          "humidity": {
+            "kind": "humidity_ratio",
+            "value": 0.041
+          },
+          "dry_air_mass_flow_kg_s": 0.07274279234026071
+        },
+        "setup": {
+          "model": "wet_chilled_water",
+          "airside_model": "prescribed",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 63.180004568518655,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128,
+          "wet_mass_transfer": {
+            "lewis_factor": 0.5,
+            "source": "Pietro Saglia (2018), University of Padua, https://hdl.handle.net/20.500.14242/173020, section 6.5.1"
+          }
+        }
+      },
+      "observations": [
+        {
+          "metric": "heat_to_air_w",
+          "measured": -1496
+        },
+        {
+          "metric": "sensible_heat_to_air_w",
+          "measured": -606
+        }
+      ]
+    },
+    {
+      "id": "wet-3",
+      "source_record": "Table 6.6, row 3, 50 g/kg",
+      "regime": "dehumidifying, circuit reconstructed",
+      "notes": "Published cooling duties converted to signed heat-to-air. Total reported duty reconciles both measured streams.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia wet coil at 50 g/kg dry air",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.05,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 298.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 316.15,
+          "humidity": {
+            "kind": "humidity_ratio",
+            "value": 0.05
+          },
+          "dry_air_mass_flow_kg_s": 0.07176847877134905
+        },
+        "setup": {
+          "model": "wet_chilled_water",
+          "airside_model": "prescribed",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 63.180004568518655,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128,
+          "wet_mass_transfer": {
+            "lewis_factor": 0.5,
+            "source": "Pietro Saglia (2018), University of Padua, https://hdl.handle.net/20.500.14242/173020, section 6.5.1"
+          }
+        }
+      },
+      "observations": [
+        {
+          "metric": "heat_to_air_w",
+          "measured": -2020
+        },
+        {
+          "metric": "sensible_heat_to_air_w",
+          "measured": -434
+        }
+      ]
+    },
+    {
+      "id": "wet-4",
+      "source_record": "Table 6.6, row 4, 53 g/kg",
+      "regime": "dehumidifying, circuit reconstructed",
+      "notes": "Published cooling duties converted to signed heat-to-air. Total reported duty reconciles both measured streams.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia wet coil at 53 g/kg dry air",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.05,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 298.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 316.15,
+          "humidity": {
+            "kind": "humidity_ratio",
+            "value": 0.053
+          },
+          "dry_air_mass_flow_kg_s": 0.0714494817622386
+        },
+        "setup": {
+          "model": "wet_chilled_water",
+          "airside_model": "prescribed",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 63.180004568518655,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128,
+          "wet_mass_transfer": {
+            "lewis_factor": 0.5,
+            "source": "Pietro Saglia (2018), University of Padua, https://hdl.handle.net/20.500.14242/173020, section 6.5.1"
+          }
+        }
+      },
+      "observations": [
+        {
+          "metric": "heat_to_air_w",
+          "measured": -2143
+        },
+        {
+          "metric": "sensible_heat_to_air_w",
+          "measured": -389
+        }
+      ]
+    }
+  ]
+}

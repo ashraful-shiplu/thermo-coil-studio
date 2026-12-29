@@ -1,0 +1,5 @@
+test_id,source_record,regime,project,metric,measured,standard_uncertainty,notes
+fit-1,formula-reference-fit-1,dry laminar isothermal,fit-1.thermocoil.json,tube_pressure_loss_pa,71.63622670128183,0.05,Analytical reference values only.
+fit-1,formula-reference-fit-1,dry laminar isothermal,fit-1.thermocoil.json,heat_to_air_w,0,,Analytical reference values only.
+fit-2,formula-reference-fit-2,dry laminar isothermal,fit-2.thermocoil.json,tube_pressure_loss_pa,165.72599386367014,0.12,Analytical reference values only.
+fit-2,formula-reference-fit-2,dry laminar isothermal,fit-2.thermocoil.json,heat_to_air_w,0,,Analytical reference values only.

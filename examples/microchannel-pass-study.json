@@ -1,0 +1,19 @@
+{
+  "notes": "Illustrative study of the pass count of the bundled microchannel example. The constraint and objectives are for software demonstration; no measured coil data.",
+  "sampling": { "kind": "factorial" },
+  "axes": [
+    { "variable": "microchannel_passes", "domain": { "kind": "levels", "values": [1, 2, 3, 4] } }
+  ],
+  "objectives": [
+    { "metric": "fluid_pressure_loss_pa", "goal": "minimize" },
+    { "metric": "heat_to_air_w", "goal": "maximize" }
+  ],
+  "constraints": [
+    { "metric": "heat_to_air_w", "min": 250, "max": null }
+  ],
+  "manufacturing": {
+    "min_wall_m": 0.00029,
+    "min_port_web_m": 0.00029
+  },
+  "verification": { "segments_per_leg": 64, "shortlist": 4 }
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "name": "R32 saturated louvered microchannel condenser",
+  "notes": "Illustrative horizontal single-pass slab with a specified air film. No experimental measurements.",
+  "geometry": {
+    "finned_length_m": 0.6,
+    "rows": 3,
+    "tubes_per_row": 8,
+    "transverse_pitch_m": 0.0254,
+    "longitudinal_pitch_m": 0.022,
+    "outside_diameter_m": 0.00952,
+    "inside_diameter_m": 0.008,
+    "roughness_m": 1.5e-6,
+    "arrangement": "inline",
+    "tube_material": {
+      "id": "c12200",
+      "name": "C12200 copper",
+      "density_kg_m3": 8940.0,
+      "conductivity_w_mk": 330.0,
+      "source": "KME Cu-DHP technical datasheet, annealed at 20 °C"
+    },
+    "fin": {
+      "pitch_m": 0.00254,
+      "thickness_m": 0.00012,
+      "material": {
+        "id": "aa3003-o",
+        "name": "3003-O aluminum",
+        "density_kg_m3": 2730.0,
+        "conductivity_w_mk": 193.0,
+        "source": "Kaiser Aluminum Alloy 3003, O temper at 20 °C"
+      }
+    }
+  },
+  "fluid": {
+    "name": "R32",
+    "backend": "r32_condenser_table",
+    "mass_flow_kg_s": 0.00525,
+    "state": {
+      "pair": "pq",
+      "pressure_pa": 2500000.0,
+      "molar_quality": 0.7
+    }
+  },
+  "air": {
+    "backend": "ideal_moist_air",
+    "pressure_pa": 101325.0,
+    "dry_bulb_k": 295.15,
+    "humidity": {
+      "kind": "relative_humidity",
+      "value": 0.4
+    },
+    "dry_air_mass_flow_kg_s": 0.14
+  },
+  "setup": {
+    "model": "r32_microchannel_condensing_section",
+    "segments_per_leg": 16,
+    "air_film_w_m2k": 30.0,
+    "air_fouling_m2k_w": 0.0,
+    "bend_loss_k": 0.0,
+    "iteration_limit": 70,
+    "result_budget_mb": 128
+  },
+  "microchannel": {
+    "tube": {
+      "length_m": 0.25,
+      "width_m": 0.02,
+      "height_m": 0.002,
+      "wall_m": 0.0003,
+      "web_m": 0.0003,
+      "ports": 14,
+      "port_width_m": 0.001,
+      "port_height_m": 0.00075,
+      "material": {
+        "id": "aa3003-o",
+        "name": "3003-O aluminum",
+        "density_kg_m3": 2730.0,
+        "conductivity_w_mk": 193.0,
+        "source": "Kaiser Aluminum Alloy 3003, O temper at 20 °C"
+      }
+    },
+    "tube_count": 2,
+    "transverse_pitch_m": 0.01015,
+    "passes": [
+      {
+        "tubes": [
+          {
+            "position": 0,
+            "entry_loss_k": 0.0
+          },
+          {
+            "position": 1,
+            "entry_loss_k": 0.0
+          }
+        ]
+      }
+    ],
+    "louver_fin": {
+      "fin_pitch_m": 0.0012,
+      "thickness_m": 0.0001,
+      "louver_pitch_m": 0.0017,
+      "louver_length_m": 0.0064,
+      "angle_deg": 23.0,
+      "contraction_loss_k": 0.0,
+      "expansion_loss_k": 0.0,
+      "material": {
+        "id": "aa3003-o",
+        "name": "3003-O aluminum",
+        "density_kg_m3": 2730.0,
+        "conductivity_w_mk": 193.0,
+        "source": "Kaiser Aluminum Alloy 3003, O temper at 20 °C"
+      }
+    }
+  }
+}

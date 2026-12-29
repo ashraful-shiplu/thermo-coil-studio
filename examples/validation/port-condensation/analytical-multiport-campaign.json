@@ -1,0 +1,88 @@
+{
+  "format": "thermocoil-port-validation/1",
+  "campaign": {
+    "id": "analytical-rectangular-port-campaign",
+    "evidence": "analytical",
+    "scope": "component",
+    "source": "Independent direct-HEOS numerical reference for two illustrative multizone ports",
+    "protocol": "Fourth-order Runge-Kutta with 512 steps per zone integrates p plus the Zivi momentum flux. Direct CoolProp 8.0.0 endpoint calls, scalar Kim-Mudawar friction and scalar Jige-Koyama bisection produce the reference values. Both pressure and quality are reference calculations. The film reference uses the Jige-Koyama equation."
+  },
+  "cases": [
+    {
+      "id": "r32-two-zone",
+      "source_record": "r32-rk4",
+      "notes": "Analytical verification with equal flow through twelve identical rectangular ports.",
+      "fluid": "r32",
+      "ports": 12,
+      "total_mass_flow_kg_s": 0.0026551874999999996,
+      "hydraulic_diameter_m": 0.00085,
+      "aspect_ratio": 0.75,
+      "roughness_m": 0.0,
+      "inlet_pressure_pa_absolute": 2450000.0,
+      "inlet_vapor_mass_quality": 0.62,
+      "evaluate_jige_koyama": true,
+      "zones": [
+        {
+          "length_m": 0.08,
+          "cells": 64,
+          "internal_heat_flux_w_m2": 6000.0
+        },
+        {
+          "length_m": 0.12,
+          "cells": 64,
+          "internal_heat_flux_w_m2": 9000.0
+        }
+      ],
+      "observed": {
+        "outlet_pressure_pa_absolute": {
+          "value": 2446178.4819429116
+        },
+        "outlet_vapor_mass_quality": {
+          "value": 0.5175142536091684
+        },
+        "outlet_quality_basis": "independent",
+        "effective_film_w_m2k": {
+          "value": 7182.9475447582945
+        }
+      }
+    },
+    {
+      "id": "r410a-two-zone",
+      "source_record": "r410a-rk4",
+      "notes": "Analytical verification with equal flow through twelve identical rectangular ports.",
+      "fluid": "r410a",
+      "ports": 12,
+      "total_mass_flow_kg_s": 0.0026551874999999996,
+      "hydraulic_diameter_m": 0.00085,
+      "aspect_ratio": 0.75,
+      "roughness_m": 0.0,
+      "inlet_pressure_pa_absolute": 2450000.0,
+      "inlet_vapor_mass_quality": 0.62,
+      "evaluate_jige_koyama": true,
+      "zones": [
+        {
+          "length_m": 0.08,
+          "cells": 64,
+          "internal_heat_flux_w_m2": 6000.0
+        },
+        {
+          "length_m": 0.12,
+          "cells": 64,
+          "internal_heat_flux_w_m2": 9000.0
+        }
+      ],
+      "observed": {
+        "outlet_pressure_pa_absolute": {
+          "value": 2447412.1996521377
+        },
+        "outlet_vapor_mass_quality": {
+          "value": 0.46560503498169725
+        },
+        "outlet_quality_basis": "independent",
+        "effective_film_w_m2k": {
+          "value": 3800.336077000044
+        }
+      }
+    }
+  ]
+}

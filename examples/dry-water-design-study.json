@@ -1,0 +1,100 @@
+{
+  "notes": "Illustrative design study of the built-in dry hot-water coil. Prices and process charges are illustrative inputs, not supplier quotations; no measured coil data.",
+  "sampling": {
+    "kind": "factorial"
+  },
+  "axes": [
+    {
+      "variable": "length_m",
+      "domain": {
+        "kind": "levels",
+        "values": [
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85
+        ]
+      }
+    },
+    {
+      "variable": "parallel_circuits",
+      "domain": {
+        "kind": "levels",
+        "values": [
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "metric": "total_cost",
+      "goal": "minimize"
+    },
+    {
+      "metric": "heat_to_air_w",
+      "goal": "maximize"
+    }
+  ],
+  "constraints": [
+    {
+      "metric": "heat_to_air_w",
+      "min": 3400.0,
+      "max": null
+    },
+    {
+      "metric": "fluid_pressure_loss_pa",
+      "min": null,
+      "max": 65000.0
+    }
+  ],
+  "manufacturing": {
+    "max_length_m": 0.85,
+    "max_height_m": null,
+    "max_depth_m": null,
+    "min_wall_m": 0.0007,
+    "min_fin_gap_m": 0.0015,
+    "min_port_web_m": null,
+    "min_return_radius_m": 0.01,
+    "available_axial_clearance_m": 0.019,
+    "round_stock": null
+  },
+  "cost": {
+    "currency": "USD",
+    "scrap_fraction": 0.05,
+    "materials": [
+      {
+        "material_id": "c12200",
+        "price_per_kg": 11.0,
+        "source": "Illustrative input for software verification. No supplier quotation."
+      },
+      {
+        "material_id": "aa3003-o",
+        "price_per_kg": 3.0,
+        "source": "Illustrative input for software verification. No supplier quotation."
+      }
+    ],
+    "charges": [
+      {
+        "name": "Assembly",
+        "basis": "coil",
+        "rate": 6.0,
+        "source": "Illustrative input for software verification. No supplier quotation."
+      },
+      {
+        "name": "Return bend work",
+        "basis": "round_return",
+        "rate": 0.33,
+        "source": "Illustrative input for software verification. No supplier quotation."
+      }
+    ]
+  },
+  "verification": {
+    "segments_per_leg": 64,
+    "shortlist": 12
+  }
+}

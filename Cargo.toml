@@ -1,0 +1,35 @@
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.92"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+thermocoil-core = { path = "crates/thermocoil-core" }
+thermocoil-airflow = { path = "crates/thermocoil-airflow" }
+thermocoil-properties = { path = "crates/thermocoil-properties" }
+thermocoil-io = { path = "crates/thermocoil-io" }
+thermocoil-solver = { path = "crates/thermocoil-solver" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+libloading = "0.8.9"
+csv = "1.4"
+clap = { version = "4.6", features = ["derive"] }
+eframe = { version = "0.34.3", default-features = false, features = ["default_fonts", "glow", "wgpu", "x11"] }
+bytemuck = { version = "1.25", features = ["derive"] }
+glam = "0.32"
+zip = { version = "4.6.1", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+rayon = "1.12"
+criterion = "0.7"
+
+[profile.release]
+lto = "thin"
+
+# Debug builds keep the airflow solution usable.
+[profile.dev.package.thermocoil-airflow]
+opt-level = 3

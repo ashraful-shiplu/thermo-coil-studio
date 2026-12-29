@@ -1,0 +1,25 @@
+[package]
+name = "thermocoil-io"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+thermocoil-core.workspace = true
+thermocoil-solver.workspace = true
+serde.workspace = true
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+thiserror.workspace = true
+libloading.workspace = true
+csv.workspace = true
+zip.workspace = true
+calamine = "0.39"
+
+[dev-dependencies]
+thermocoil-properties.workspace = true
+criterion.workspace = true
+
+[[bench]]
+name = "reporting"
+harness = false

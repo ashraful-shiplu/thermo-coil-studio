@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "name": "Illustrative R410A U-shaped condenser with the fan on top",
+  "notes": "Illustrative outdoor unit with a calculated cabinet airflow. The cabinet, the fan curve and the operating conditions describe no real product. No experimental measurements.",
+  "geometry": {
+    "finned_length_m": 1.95,
+    "rows": 2,
+    "tubes_per_row": 36,
+    "transverse_pitch_m": 0.0254,
+    "longitudinal_pitch_m": 0.022,
+    "outside_diameter_m": 0.00997,
+    "inside_diameter_m": 0.009298,
+    "roughness_m": 1.5e-6,
+    "arrangement": "staggered",
+    "tube_material": {
+      "id": "c12200",
+      "name": "C12200 copper",
+      "density_kg_m3": 8940.0,
+      "conductivity_w_mk": 330.0,
+      "source": "KME Cu-DHP technical datasheet, annealed at 20 °C"
+    },
+    "fin": {
+      "pitch_m": 0.0018,
+      "thickness_m": 0.00012,
+      "material": {
+        "id": "aa3003-o",
+        "name": "3003-O aluminum",
+        "density_kg_m3": 2730.0,
+        "conductivity_w_mk": 193.0,
+        "source": "Kaiser Aluminum Alloy 3003, O temper at 20 °C"
+      }
+    }
+  },
+  "fluid": {
+    "name": "R410A",
+    "backend": "r410a_condenser_table",
+    "mass_flow_kg_s": 0.1,
+    "state": {
+      "pair": "pt",
+      "pressure_pa": 2450000.0,
+      "temperature_k": 333.15
+    }
+  },
+  "air": {
+    "backend": "ideal_moist_air",
+    "pressure_pa": 101325.0,
+    "dry_bulb_k": 300.15,
+    "humidity": {
+      "kind": "relative_humidity",
+      "value": 0.4
+    },
+    "dry_air_mass_flow_kg_s": 2.0
+  },
+  "setup": {
+    "model": "dry_r410a_condenser",
+    "airside_model": "wang_dry",
+    "segments_per_leg": 16,
+    "air_film_w_m2k": 50.0,
+    "air_fouling_m2k_w": 0.0,
+    "bend_loss_k": 0.65,
+    "iteration_limit": 70,
+    "result_budget_mb": 128
+  },
+  "circuit_layout": {
+    "branches": [
+      {
+        "inlet_loss_k": 0.0,
+        "passes": [
+          {
+            "row": 0,
+            "position": 0,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 1,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 2,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 3,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 4,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 5,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 6,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 7,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 7,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 6,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 5,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 4,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 3,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 2,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 1,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 0,
+            "reverse_axial": true
+          }
+        ]
+      },
+      {
+        "inlet_loss_k": 0.0,
+        "passes": [
+          {
+            "row": 0,
+            "position": 8,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 9,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 10,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 11,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 12,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 13,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 14,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 15,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 16,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 17,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 17,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 16,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 15,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 14,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 13,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 12,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 11,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 10,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 9,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 8,
+            "reverse_axial": true
+          }
+        ]
+      },
+      {
+        "inlet_loss_k": 0.0,
+        "passes": [
+          {
+            "row": 0,
+            "position": 18,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 19,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 20,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 21,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 22,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 23,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 24,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 25,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 25,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 24,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 23,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 22,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 21,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 20,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 19,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 18,
+            "reverse_axial": true
+          }
+        ]
+      },
+      {
+        "inlet_loss_k": 0.0,
+        "passes": [
+          {
+            "row": 0,
+            "position": 26,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 27,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 28,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 29,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 30,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 31,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 32,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 33,
+            "reverse_axial": true
+          },
+          {
+            "row": 0,
+            "position": 34,
+            "reverse_axial": false
+          },
+          {
+            "row": 0,
+            "position": 35,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 35,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 34,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 33,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 32,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 31,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 30,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 29,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 28,
+            "reverse_axial": true
+          },
+          {
+            "row": 1,
+            "position": 27,
+            "reverse_axial": false
+          },
+          {
+            "row": 1,
+            "position": 26,
+            "reverse_axial": true
+          }
+        ]
+      }
+    ]
+  },
+  "coil_shape": {
+    "air_inlet": "outside",
+    "bends": [
+      {
+        "start_m": 0.52,
+        "angle_rad": 1.5707963267948966,
+        "inner_radius_m": 0.08
+      },
+      {
+        "start_m": 1.2644424703,
+        "angle_rad": 1.5707963267948966,
+        "inner_radius_m": 0.08
+      }
+    ]
+  },
+  "fan_system": {
+    "source": "Illustrative axial fan curve for one fan at a fixed speed. It describes no real fan.",
+    "reference_air_density_kg_m3": 1.2,
+    "pressure_basis": "static",
+    "points": [
+      {
+        "volume_flow_m3_s": 0.6,
+        "pressure_rise_pa": 110.0
+      },
+      {
+        "volume_flow_m3_s": 1.0,
+        "pressure_rise_pa": 90.0
+      },
+      {
+        "volume_flow_m3_s": 1.4,
+        "pressure_rise_pa": 70.0
+      },
+      {
+        "volume_flow_m3_s": 1.8,
+        "pressure_rise_pa": 44.0
+      },
+      {
+        "volume_flow_m3_s": 2.3,
+        "pressure_rise_pa": 0.0
+      }
+    ],
+    "external_resistance_pa_s2_m6": 0.0
+  },
+  "cabinet": {
+    "width_m": 0.744,
+    "depth_m": 0.66,
+    "height_m": 1.1,
+    "coil_from_left_m": 0.0,
+    "coil_from_floor_m": 0.02,
+    "fan_position": "top",
+    "air_direction": "draw",
+    "shroud": {
+      "opening_diameter_m": 0.6,
+      "hub_diameter_m": 0.16,
+      "depth_inside_m": 0.1
+    },
+    "fans": [
+      {
+        "from_left_m": 0.372,
+        "across_m": 0.33
+      }
+    ],
+    "grid": "normal"
+  }
+}

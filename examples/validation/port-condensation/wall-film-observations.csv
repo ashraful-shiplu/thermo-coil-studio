@@ -1,0 +1,15 @@
+id,source,evidence,fluid,pressure_pa_absolute,vapor_mass_quality,mass_flux_kg_m2s,hydraulic_diameter_m,aspect_ratio,roughness_m,wall_boundary,wall_value,observable,reference,test_length_m
+wall-r32-1,matsumoto-et-al-figure9,measured,r32,2480000,0.720,200,0.00102,1,0,internal-heat-flux-w-m2,2000,film_w_m2k,7050,0.2
+wall-r32-2,matsumoto-et-al-figure9,measured,r32,2480000,0.616,200,0.00102,1,0,internal-heat-flux-w-m2,2000,film_w_m2k,7500,0.2
+wall-r32-3,matsumoto-et-al-figure9,measured,r32,2480000,0.484,200,0.00102,1,0,internal-heat-flux-w-m2,2000,film_w_m2k,6400,0.2
+wall-r32-4,matsumoto-et-al-figure9,measured,r32,2480000,0.302,200,0.00102,1,0,internal-heat-flux-w-m2,2000,film_w_m2k,6000,0.2
+wall-r32-5,matsumoto-et-al-figure9,measured,r32,2480000,0.202,200,0.00102,1,0,internal-heat-flux-w-m2,2000,film_w_m2k,7250,0.2
+wall-r32-6,matsumoto-et-al-figure9,measured,r32,2480000,0.098,200,0.00102,1,0,internal-heat-flux-w-m2,2000,film_w_m2k,6150,0.2
+wall-r410a-100-1,jige-koyama-figure8-g100,analytical,r410a,2422125,0.800,100,0.00085,0.6947,0,wall-subcooling-k,3,nusselt,38,
+wall-r410a-100-2,jige-koyama-figure8-g100,analytical,r410a,2422125,0.600,100,0.00085,0.6947,0,wall-subcooling-k,3,nusselt,35,
+wall-r410a-100-3,jige-koyama-figure8-g100,analytical,r410a,2422125,0.400,100,0.00085,0.6947,0,wall-subcooling-k,3,nusselt,32,
+wall-r410a-100-4,jige-koyama-figure8-g100,analytical,r410a,2422125,0.200,100,0.00085,0.6947,0,wall-subcooling-k,3,nusselt,27,
+wall-r410a-400-1,jige-koyama-figure8-g400,analytical,r410a,2422125,0.800,400,0.00085,0.6947,0,wall-subcooling-k,3,nusselt,61,
+wall-r410a-400-2,jige-koyama-figure8-g400,analytical,r410a,2422125,0.600,400,0.00085,0.6947,0,wall-subcooling-k,3,nusselt,49,
+wall-r410a-400-3,jige-koyama-figure8-g400,analytical,r410a,2422125,0.400,400,0.00085,0.6947,0,wall-subcooling-k,3,nusselt,40,
+wall-r410a-400-4,jige-koyama-figure8-g400,analytical,r410a,2422125,0.200,400,0.00085,0.6947,0,wall-subcooling-k,3,nusselt,32,

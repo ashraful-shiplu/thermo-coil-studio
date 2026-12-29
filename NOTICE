@@ -1,0 +1,9 @@
+ThermoCoil Studio
+Copyright 2026 Mohammad Ashraful Alam Shiplu
+
+The refrigerant and water property tables in this product were calculated with
+CoolProp (https://coolprop.org), Copyright (c) 2012-2018 Ian H. Bell and other
+CoolProp developers, MIT License.
+
+THIRD-PARTY-NOTICES.md lists the libraries, fonts and published data that this
+product uses, with their licenses and sources.

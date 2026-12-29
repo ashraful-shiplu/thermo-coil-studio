@@ -1,0 +1,45 @@
+[package]
+name = "thermocoil-solver"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+thermocoil-airflow.workspace = true
+thermocoil-core.workspace = true
+serde.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+thermocoil-properties.workspace = true
+criterion.workspace = true
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+
+[[bench]]
+name = "dry_rating"
+harness = false
+
+[[bench]]
+name = "design_study"
+harness = false
+
+[[bench]]
+name = "experimental_validation"
+harness = false
+
+[[bench]]
+name = "measured_campaign"
+harness = false
+
+[[bench]]
+name = "fan_system"
+harness = false
+
+[[bench]]
+name = "wet_fan_system"
+harness = false
+
+[[bench]]
+name = "native_properties"
+harness = false

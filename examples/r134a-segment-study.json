@@ -1,0 +1,21 @@
+{
+  "notes": "Illustrative study of the two-segment R134a V-pair example, for software demonstration; no measured coil data.",
+  "sampling": { "kind": "factorial" },
+  "axes": [
+    { "variable": "length_m", "domain": { "kind": "levels", "values": [0.9, 1.1] } },
+    { "variable": "fin_pitch_m", "domain": { "kind": "levels", "values": [0.0021, 0.00254] } }
+  ],
+  "manufacturing": { "max_length_m": 1.0 },
+  "cost": {
+    "currency": "USD",
+    "scrap_fraction": 0.05,
+    "materials": [
+      { "material_id": "c12200", "price_per_kg": 11.0, "source": "Illustrative input for software verification. No supplier quotation." },
+      { "material_id": "aa3003-o", "price_per_kg": 3.0, "source": "Illustrative input for software verification. No supplier quotation." }
+    ],
+    "charges": [
+      { "name": "Assembly", "basis": "coil", "rate": 6.0, "source": "Illustrative input for software verification. No supplier quotation." },
+      { "name": "Return bend work", "basis": "round_return", "rate": 0.33, "source": "Illustrative input for software verification. No supplier quotation." }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "name": "Illustrative fully wet coil with fan and external resistance",
+  "notes": "Illustrative verification case using the published fully wet Wang correlation and an analytical fan load. The search window lies inside the selected coil's fully wet single-vapor domain.",
+  "geometry": {
+    "finned_length_m": 0.48,
+    "rows": 4,
+    "tubes_per_row": 6,
+    "transverse_pitch_m": 0.0254,
+    "longitudinal_pitch_m": 0.022,
+    "outside_diameter_m": 0.00997,
+    "inside_diameter_m": 0.009298,
+    "roughness_m": 1.5e-06,
+    "arrangement": "staggered",
+    "tube_material": {
+      "id": "c12200",
+      "name": "C12200 copper",
+      "density_kg_m3": 8940.0,
+      "conductivity_w_mk": 330.0,
+      "source": "KME Cu-DHP technical datasheet, annealed at 20 °C"
+    },
+    "fin": {
+      "pitch_m": 0.00203,
+      "thickness_m": 0.00013,
+      "material": {
+        "id": "aa3003-o",
+        "name": "3003-O aluminum",
+        "density_kg_m3": 2730.0,
+        "conductivity_w_mk": 193.0,
+        "source": "Kaiser Aluminum Alloy 3003, O temper at 20 °C"
+      }
+    }
+  },
+  "fluid": {
+    "name": "Water",
+    "backend": "water_table",
+    "mass_flow_kg_s": 0.108,
+    "state": {
+      "pair": "pt",
+      "pressure_pa": 420000.0,
+      "temperature_k": 280.15
+    }
+  },
+  "air": {
+    "backend": "ideal_moist_air",
+    "pressure_pa": 101325.0,
+    "dry_bulb_k": 300.15,
+    "humidity": {
+      "kind": "relative_humidity",
+      "value": 0.9
+    },
+    "dry_air_mass_flow_kg_s": 0.19
+  },
+  "setup": {
+    "model": "wet_chilled_water",
+    "airside_model": "wang_wet",
+    "segments_per_leg": 16,
+    "air_film_w_m2k": 52.0,
+    "air_fouling_m2k_w": 0.0,
+    "bend_loss_k": 0.65,
+    "iteration_limit": 70,
+    "result_budget_mb": 128
+  },
+  "fan_system": {
+    "source": "Illustrative piecewise-linear fan total-pressure input at fixed speed for numerical verification.",
+    "reference_air_density_kg_m3": 1.2,
+    "points": [
+      {
+        "volume_flow_m3_s": 0.0,
+        "pressure_rise_pa": 210.0
+      },
+      {
+        "volume_flow_m3_s": 0.13,
+        "pressure_rise_pa": 180.0
+      },
+      {
+        "volume_flow_m3_s": 0.24,
+        "pressure_rise_pa": 80.0
+      },
+      {
+        "volume_flow_m3_s": 0.38,
+        "pressure_rise_pa": 0.0
+      }
+    ],
+    "external_resistance_pa_s2_m6": 500.0,
+    "flow_window": {
+      "minimum_m3_s": 0.17,
+      "maximum_m3_s": 0.26
+    }
+  }
+}

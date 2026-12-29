@@ -1,0 +1,16 @@
+{
+  "notes": "Illustrative inputs for the vertical-header takeoff calculation: an even split of 5 g/s over five outlets, not a measured distribution.",
+  "pressure_pa_absolute": 938000,
+  "vapor_mass_quality": 0.4,
+  "total_flow_kg_s": 0.005,
+  "inside_diameter_m": 0.01544,
+  "minimum_open_area_m2": 9.5E-05,
+  "liquid_reaches_all_outlets": true,
+  "outlet_flow_kg_s": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+  ]
+}

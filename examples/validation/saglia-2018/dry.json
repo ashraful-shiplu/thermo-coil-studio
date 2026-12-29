@@ -1,0 +1,572 @@
+{
+  "format": "thermocoil-validation/1",
+  "campaign": {
+    "id": "saglia-2018-plain-fin-dry",
+    "evidence": "experimental",
+    "scope": "component",
+    "source": "Pietro Saglia (2018), University of Padua, https://hdl.handle.net/20.500.14242/173020, Tables 6.1, 6.2, and 6.5",
+    "protocol": "Compare the dry effective external film. Table 6.5 uses LMTD data reduction, internal convection and external surface efficiency. No pointwise coefficient uncertainty is published."
+  },
+  "cases": [
+    {
+      "id": "dry-1",
+      "source_record": "Table 6.5, column 1, 0.82 m/s",
+      "regime": "dry component",
+      "notes": "Published reduced coefficient includes external surface efficiency and is independent of Wang's development data.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia dry film at 0.82 m/s",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.068,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 328.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 299.15,
+          "humidity": {
+            "kind": "relative_humidity",
+            "value": 0.5
+          },
+          "dry_air_mass_flow_kg_s": 0.034512437941872746
+        },
+        "setup": {
+          "model": "dry_single_phase",
+          "airside_model": "wang_dry",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 42.0,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128
+        }
+      },
+      "observations": [
+        {
+          "metric": "dry_effective_air_film_w_m2k",
+          "measured": 24
+        }
+      ]
+    },
+    {
+      "id": "dry-2",
+      "source_record": "Table 6.5, column 2, 1.16 m/s",
+      "regime": "dry component",
+      "notes": "Published reduced coefficient includes external surface efficiency and is independent of Wang's development data.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia dry film at 1.16 m/s",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.068,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 328.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 299.15,
+          "humidity": {
+            "kind": "relative_humidity",
+            "value": 0.5
+          },
+          "dry_air_mass_flow_kg_s": 0.0488224731860639
+        },
+        "setup": {
+          "model": "dry_single_phase",
+          "airside_model": "wang_dry",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 42.0,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128
+        }
+      },
+      "observations": [
+        {
+          "metric": "dry_effective_air_film_w_m2k",
+          "measured": 33
+        }
+      ]
+    },
+    {
+      "id": "dry-3",
+      "source_record": "Table 6.5, column 3, 1.56 m/s",
+      "regime": "dry component",
+      "notes": "Published reduced coefficient includes external surface efficiency and is independent of Wang's development data.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia dry film at 1.56 m/s",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.068,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 328.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 299.15,
+          "humidity": {
+            "kind": "relative_humidity",
+            "value": 0.5
+          },
+          "dry_air_mass_flow_kg_s": 0.06565780876746524
+        },
+        "setup": {
+          "model": "dry_single_phase",
+          "airside_model": "wang_dry",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 42.0,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128
+        }
+      },
+      "observations": [
+        {
+          "metric": "dry_effective_air_film_w_m2k",
+          "measured": 44
+        }
+      ]
+    },
+    {
+      "id": "dry-4",
+      "source_record": "Table 6.5, column 4, 1.71 m/s",
+      "regime": "dry component",
+      "notes": "Published reduced coefficient includes external surface efficiency and is independent of Wang's development data.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia dry film at 1.71 m/s",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.068,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 328.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 299.15,
+          "humidity": {
+            "kind": "relative_humidity",
+            "value": 0.5
+          },
+          "dry_air_mass_flow_kg_s": 0.07197105961049075
+        },
+        "setup": {
+          "model": "dry_single_phase",
+          "airside_model": "wang_dry",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 42.0,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128
+        }
+      },
+      "observations": [
+        {
+          "metric": "dry_effective_air_film_w_m2k",
+          "measured": 48
+        }
+      ]
+    },
+    {
+      "id": "dry-5",
+      "source_record": "Table 6.5, column 5, 1.94 m/s",
+      "regime": "dry component",
+      "notes": "Published reduced coefficient includes external surface efficiency and is independent of Wang's development data.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia dry film at 1.94 m/s",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.068,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 328.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 299.15,
+          "humidity": {
+            "kind": "relative_humidity",
+            "value": 0.5
+          },
+          "dry_air_mass_flow_kg_s": 0.08165137756979651
+        },
+        "setup": {
+          "model": "dry_single_phase",
+          "airside_model": "wang_dry",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 42.0,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128
+        }
+      },
+      "observations": [
+        {
+          "metric": "dry_effective_air_film_w_m2k",
+          "measured": 54
+        }
+      ]
+    },
+    {
+      "id": "dry-6",
+      "source_record": "Table 6.5, column 6, 2.3 m/s",
+      "regime": "dry component",
+      "notes": "Published reduced coefficient includes external surface efficiency and is independent of Wang's development data.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia dry film at 2.3 m/s",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.068,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 328.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 299.15,
+          "humidity": {
+            "kind": "relative_humidity",
+            "value": 0.5
+          },
+          "dry_air_mass_flow_kg_s": 0.0968031795930577
+        },
+        "setup": {
+          "model": "dry_single_phase",
+          "airside_model": "wang_dry",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 42.0,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128
+        }
+      },
+      "observations": [
+        {
+          "metric": "dry_effective_air_film_w_m2k",
+          "measured": 62
+        }
+      ]
+    },
+    {
+      "id": "dry-7",
+      "source_record": "Table 6.5, column 7, 2.71 m/s",
+      "regime": "dry component",
+      "notes": "Published reduced coefficient includes external surface efficiency and is independent of Wang's development data.",
+      "project": {
+        "schema_version": 1,
+        "name": "Saglia dry film at 2.71 m/s",
+        "notes": "Table 6.1 dimensions. Unreported absolute pressures use 101325 Pa for air and 200000 Pa for water. Smooth tubes, zero connector K, catalog metal properties and the built-in increasing-air-row serial circuit are reconstruction assumptions. No pressure loss validation.",
+        "geometry": {
+          "finned_length_m": 0.234,
+          "rows": 4,
+          "tubes_per_row": 6,
+          "transverse_pitch_m": 0.025,
+          "longitudinal_pitch_m": 0.0215,
+          "outside_diameter_m": 0.00952,
+          "inside_diameter_m": 0.008098000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.002,
+            "thickness_m": 0.00012,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.155,
+            "depth_m": 0.088
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.068,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 328.15
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 101325.0,
+          "dry_bulb_k": 299.15,
+          "humidity": {
+            "kind": "relative_humidity",
+            "value": 0.5
+          },
+          "dry_air_mass_flow_kg_s": 0.11405939856399411
+        },
+        "setup": {
+          "model": "dry_single_phase",
+          "airside_model": "wang_dry",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 42.0,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128
+        }
+      },
+      "observations": [
+        {
+          "metric": "dry_effective_air_film_w_m2k",
+          "measured": 71
+        }
+      ]
+    }
+  ]
+}

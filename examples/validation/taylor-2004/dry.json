@@ -1,0 +1,318 @@
+{
+  "format": "thermocoil-validation/1",
+  "campaign": {
+    "id": "taylor-2004-coil-c",
+    "evidence": "experimental",
+    "scope": "reconstructed_coil",
+    "source": "Creed Taylor (2004), Georgia Institute of Technology, https://hdl.handle.net/1853/4890, Tables 3.1\u20133.3 and Appendix I",
+    "protocol": "One aggregate of Appendix I runs 19\u201348 (10 May 2004). Compare reported air-side duty, outlet temperatures and measured pressure drop across the coil. The instrument accuracy limits do not establish per-observation standard uncertainties. A two-row dry reconstruction uses the original Wang correlation without fitting."
+  },
+  "cases": [
+    {
+      "id": "coil-c-runs-19-48",
+      "source_record": "Appendix I, p. 100, Coil C, runs 19\u201348 (13:08:06\u201313:37:06)",
+      "regime": "dry, cross-counterflow reconstruction",
+      "notes": "The recorded air mass flow is interpreted as moist-air mass and converted to a dry-air basis. The room barometer supplies the approximate coil inlet air pressure. Flat fins approximate the rippled leading and trailing edges. The tube-side pressure drop is excluded because the routing and local and header losses are unreported.",
+      "project": {
+        "schema_version": 1,
+        "name": "Taylor Coil C dry reconstruction",
+        "notes": "Published dimensions, circuit count and airflow direction. The flat envelope, exact hairpin route, tube ID, water absolute inlet pressure, smooth wall and zero connector K are reconstruction assumptions.",
+        "geometry": {
+          "finned_length_m": 0.4572,
+          "rows": 2,
+          "tubes_per_row": 18,
+          "transverse_pitch_m": 0.0254,
+          "longitudinal_pitch_m": 0.019558,
+          "outside_diameter_m": 0.009524999999999999,
+          "inside_diameter_m": 0.008509000000000001,
+          "roughness_m": 0.0,
+          "arrangement": "staggered",
+          "tube_material": {
+            "id": "c12200",
+            "name": "C12200 copper",
+            "density_kg_m3": 8940.0,
+            "conductivity_w_mk": 330.0,
+            "source": "KME Cu-DHP technical datasheet, annealed at 20 \u00b0C"
+          },
+          "fin": {
+            "pitch_m": 0.0012095238095238094,
+            "thickness_m": 0.000127,
+            "material": {
+              "id": "aa3003-o",
+              "name": "3003-O aluminum",
+              "density_kg_m3": 2730.0,
+              "conductivity_w_mk": 193.0,
+              "source": "Kaiser Aluminum Alloy 3003, O temper at 20 \u00b0C"
+            }
+          },
+          "envelope": {
+            "height_m": 0.4572,
+            "depth_m": 0.039116
+          }
+        },
+        "fluid": {
+          "name": "Water",
+          "backend": "water_table",
+          "mass_flow_kg_s": 0.7862645740308334,
+          "state": {
+            "pair": "pt",
+            "pressure_pa": 200000,
+            "temperature_k": 317.9537037037037
+          }
+        },
+        "air": {
+          "backend": "ideal_moist_air",
+          "pressure_pa": 98780.96713,
+          "dry_bulb_k": 300.2518518518518,
+          "humidity": {
+            "kind": "relative_humidity",
+            "value": 0.59
+          },
+          "dry_air_mass_flow_kg_s": 0.7714376200240478
+        },
+        "setup": {
+          "model": "dry_single_phase",
+          "airside_model": "wang_dry",
+          "segments_per_leg": 32,
+          "air_film_w_m2k": 42.0,
+          "air_fouling_m2k_w": 0.0,
+          "bend_loss_k": 0.0,
+          "iteration_limit": 70,
+          "result_budget_mb": 128
+        },
+        "circuit_layout": {
+          "branches": [
+            {
+              "inlet_loss_k": 0.0,
+              "passes": [
+                {
+                  "row": 1,
+                  "position": 0,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 1,
+                  "position": 1,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 1,
+                  "position": 2,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 1,
+                  "position": 3,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 0,
+                  "position": 1,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 0,
+                  "position": 0,
+                  "reverse_axial": true
+                }
+              ]
+            },
+            {
+              "inlet_loss_k": 0.0,
+              "passes": [
+                {
+                  "row": 1,
+                  "position": 4,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 1,
+                  "position": 5,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 0,
+                  "position": 3,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 0,
+                  "position": 2,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 0,
+                  "position": 5,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 0,
+                  "position": 4,
+                  "reverse_axial": true
+                }
+              ]
+            },
+            {
+              "inlet_loss_k": 0.0,
+              "passes": [
+                {
+                  "row": 1,
+                  "position": 6,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 1,
+                  "position": 7,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 1,
+                  "position": 8,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 1,
+                  "position": 9,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 0,
+                  "position": 7,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 0,
+                  "position": 6,
+                  "reverse_axial": true
+                }
+              ]
+            },
+            {
+              "inlet_loss_k": 0.0,
+              "passes": [
+                {
+                  "row": 1,
+                  "position": 10,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 1,
+                  "position": 11,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 0,
+                  "position": 9,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 0,
+                  "position": 8,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 0,
+                  "position": 11,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 0,
+                  "position": 10,
+                  "reverse_axial": true
+                }
+              ]
+            },
+            {
+              "inlet_loss_k": 0.0,
+              "passes": [
+                {
+                  "row": 1,
+                  "position": 12,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 1,
+                  "position": 13,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 1,
+                  "position": 14,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 1,
+                  "position": 15,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 0,
+                  "position": 13,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 0,
+                  "position": 12,
+                  "reverse_axial": true
+                }
+              ]
+            },
+            {
+              "inlet_loss_k": 0.0,
+              "passes": [
+                {
+                  "row": 1,
+                  "position": 16,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 1,
+                  "position": 17,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 0,
+                  "position": 15,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 0,
+                  "position": 14,
+                  "reverse_axial": true
+                },
+                {
+                  "row": 0,
+                  "position": 17,
+                  "reverse_axial": false
+                },
+                {
+                  "row": 0,
+                  "position": 16,
+                  "reverse_axial": true
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "observations": [
+        {
+          "metric": "heat_to_air_w",
+          "measured": 7367.333333333334
+        },
+        {
+          "metric": "air_outlet_temperature_k",
+          "measured": 309.32037037037037
+        },
+        {
+          "metric": "fluid_outlet_temperature_k",
+          "measured": 315.7351851851852
+        },
+        {
+          "metric": "air_pressure_loss_pa",
+          "measured": 109.5991204
+        }
+      ]
+    }
+  ]
+}
